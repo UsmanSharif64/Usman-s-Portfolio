@@ -2,9 +2,14 @@
 * {
   box-sizing: border-box;
 }
-
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 html {
   scroll-behavior: smooth;
+   max-width: 100%;
+  overflow-x: hidden;
 }
 
 body {
@@ -508,6 +513,16 @@ header {
     font-size: 2.5rem;
   }
 
+  .work h2 {
+    font-size: 0.80rem;
+  }
+
+  .work p {
+    font-size: 0.50em;
+  }
+ .work i {
+font-size: 20px;
+ }
   .about-img,
   .about-img img {
     height: 500px;
